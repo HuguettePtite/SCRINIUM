@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useState, useRef } from 'react';
 import { WelcomeScreen } from './components/WelcomeScreen';
 import { SubscriptionForm } from './components/SubscriptionForm';
 import { HomeScreen } from './components/HomeScreen';
@@ -7,7 +7,7 @@ import { BookOpen, Sparkles } from 'lucide-react';
 type Screen = 'welcome' | 'subscription' | 'complete' | 'home';
 
 export default function App() {
-  const [currentScreen, setCurrentScreen] = useState<Screen>('home');
+  const [currentScreen, setCurrentScreen] = useState<Screen>('welcome');
 
   const renderScreen = () => {
     switch (currentScreen) {

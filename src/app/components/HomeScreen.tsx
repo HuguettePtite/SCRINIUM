@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useState, useRef } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { Search, BookOpen, Library, BookMarked, Settings, FileText, PenLine, Camera, Cloud, ShieldCheck, Download, Loader2, Feather } from 'lucide-react';
 import { ImageWithFallback } from './figma/ImageWithFallback';
@@ -38,6 +38,7 @@ const books = [
 ];
 
 export function HomeScreen() {
+  const fileInputRef = useRef<HTMLInputElement>(null);
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedCategory, setSelectedCategory] = useState('Libros');
   const [activeTab, setActiveTab] = useState('biblioteca');
@@ -56,7 +57,28 @@ export function HomeScreen() {
   const [isDownloading, setIsDownloading] = useState<string | null>(null);
   const [showArrivalModal, setShowArrivalModal] = useState<{name: string} | null>(null);
   const [showTranscribeModal, setShowTranscribeModal] = useState(false);
+  
+  const handleCategoryClick = (category: string) => {
+  setSelectedCategory(category);
 
+  if (category === 'Importar') {
+    // Alterna el menú desplegable de opciones de importación
+    setShowImportMenu((prev) => !prev);
+  } else {
+    setShowImportMenu(false);
+  }
+};
+
+const handleFileSelect = (event: React.ChangeEvent<HTMLInputElement>) => {
+  const file = event.target.files?.[0];
+  if (file) {
+    console.log('Archivo listo para procesar:', file.name);
+    // Dispara el flujo de confirmación del documento
+    setShowConfirmation(true);
+  }
+  setShowImportMenu(false);
+};
+  
   const searchResults = [
     { id: 'res1', title: 'Edición Crítica (1924)', source: 'Repositorio UNAM (PDF)', type: 'PDF' },
     { id: 'res2', title: 'Tristia: Loeb Classical Library', source: 'JSTOR (Epub)', type: 'Epub' },
