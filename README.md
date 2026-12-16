@@ -3,7 +3,7 @@
 > *Un estuche digital inteligente para humanistas y filólogos. Digitaliza, restaura y organiza fuentes primarias en latín, griego e italiano para transformar materiales físicos dañados en una biblioteca bilingüe interactiva y portable.*
 
 [![Figma Prototype](https://img.shields.io/badge/Figma-Ver%20Dise%C3%B1o%20UX%2FUI-F24E1E?style=for-the-badge&logo=figma&logoColor=white)](https://www.figma.com/design/lvZRh2DIGLNN4CmQ5twEFH/Scrinium-Mobile-App-Design)
-![Status](https://img.shields.io/badge/Estado-Prototipo%20Funcional%20%26%20Arquitectura%20AI--Native-6A0DAD?style=for-the-badge)
+[![Status](https://img.shields.io/badge/Estado-Prototipo%20Funcional%20%26%20Arquitectura%20AI--Native-6A0DAD?style=for-the-badge)](https://huguette-portfolio.vercel.app/scrinium.html)
 
 ---
 
