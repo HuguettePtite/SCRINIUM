@@ -36,7 +36,7 @@ A través de flujos asistidos por visión computacional y modelos de lenguaje, S
 ## 🛠️ Stack Tecnológico & Ejecución Local
 
 * **Diseño UX/UI y Arquitectura de Información:** Figma ([Explorar archivo de diseño](https://www.figma.com/design/lvZRh2DIGLNN4CmQ5twEFH/Scrinium-Mobile-App-Design))
-* **Frontend:** HTML5, CSS3, JavaScript / React (Prototipo interactivo). Ver Estudio de Caso y Demo en Vivo ([Explorar Proyecto en Portfolio](link_cuando_lo_tenga))
+* **Frontend:** HTML5, CSS3, JavaScript / React (Prototipo interactivo). Ver Estudio de Caso y Demo en Vivo ([Explorar Proyecto en Portfolio](https://huguette-portfolio.vercel.app/scrinium.html))
 * **Pipeline de IA Generativa (En diseño e implementación):**
   * **OCR & Visión:** Extracción multilingüe especializada y restauración por *in-painting*.
   * **RAG & Embeddings:** Búsqueda semántica sobre bibliotecas personales y corpus filológicos.
